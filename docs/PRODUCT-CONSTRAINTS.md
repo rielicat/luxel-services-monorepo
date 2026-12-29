@@ -10,8 +10,8 @@ Compacted from `AGENTS.md` sections "Product constraints (user-set)" and
   service page. One `Ingresar` button. No dropdown. No header CTA.
 - Service icons share one color (`bg-primary/10 text-primary`).
 - One plan only (`packages/shared/src/plan-pricing.ts`): 12% of the booking
-  revenue, IVA included, per listing per month. Luxel bills monthly,
-  off-platform. There is no fixed fee and no other plan. Do not add a second
+  revenue, IVA included, per listing per month. Airbnb pays
+  Luxel its share. There is no fixed fee and no other plan. Do not add a second
   plan, a plan picker, or a "recomendado" badge. No free trial. The calculator
   turns a monthly revenue into the fee; it compares nothing.
 - The commission base is the booking only. The guest cleaning fee is 100% for
@@ -20,10 +20,13 @@ Compacted from `AGENTS.md` sections "Product constraints (user-set)" and
   `packages/core/src/revenue.ts` is the host payout minus that fee. Luxel pays
   the crew against a document — a contract or a boleta de honorarios — so the
   fee is a documented pass-through and not undeclared Luxel revenue.
-- **Not true yet.** Airbnb co-host payout splitting is not configured on any
-  listing. Airbnb pays the host and Luxel invoices monthly, off-platform. No
-  copy may say that Airbnb pays Luxel, deducts our fee, or splits the payout.
-  An operator must set the split up first, then this line changes.
+- **Airbnb splits each payout.** An operator sets the split up in Airbnb when
+  the plan starts. With each booking, Airbnb pays the host their share and pays
+  Luxel its share. Luxel sends a monthly report. No copy may say that Luxel
+  invoices at the end of the month or that the host must transfer money.
+- **The exit has no fixed notice period.** There is no lock-in and no penalty.
+  Luxel agrees a prudent handover period with the host, based on the bookings
+  already taken. No copy may promise a number of days.
 - Hosts never see the crew or the guest messages. Those are Luxel operations.
 - **The website never sends anyone to WhatsApp.** No page a host or a visitor
   reads offers a `wa.me` link, a "message us on WhatsApp" button or WhatsApp as

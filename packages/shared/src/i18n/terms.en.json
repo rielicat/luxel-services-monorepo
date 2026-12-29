@@ -4,9 +4,9 @@
   "title": "Terms of service",
   "lead": "Here, with no fine print, is how managing your Airbnb with us works: what we do, what we do not do, what we charge, what that charge is calculated on, and how you leave the day you want to leave.",
   "updated_label": "Updated on",
-  "updated_value": "4 September 2026",
+  "updated_value": "29 December 2026",
   "version_label": "Version",
-  "version_value": "1.0",
+  "version_value": "1.1",
   "lang_label": "Read in",
   "lang_es": "Español",
   "lang_en": "English",
@@ -127,15 +127,15 @@
       "title": "What the 12% is calculated on",
       "plain": "On the reservation, and never on the cleaning fee the guest pays.",
       "body": [
-        "The base is what Airbnb pays you for the reservation, minus the cleaning fee the guest paid on that same reservation.",
+        "The base is what Airbnb pays for the reservation, before it is split, minus the cleaning fee the guest paid on that same reservation.",
         "That cleaning fee goes whole to the cleaning crew. We keep none of it and we charge no commission on it. We pay the crew against a document — a contract or a professional services invoice — so it is visible where that money ends up.",
-        "A reservation counts in the month the guest leaves. A stay in progress does not count yet: it counts in the month it ends. A month with no departures costs nothing, and there is no floor underneath.",
-        "We recognise that fee by how Airbnb labels it. If a booking arrives in another currency, or with the cleaning fee labelled in a way we do not recognise, we review it with you by hand before charging it. If we overcharge you anyway, we give it back."
+        "The charge happens when Airbnb pays the reservation. In your report, the reservation appears in the month the guest leaves. With no reservations there is no charge, and there is no floor underneath.",
+        "We recognise that fee by how Airbnb labels it. If a booking arrives in another currency, or with the cleaning fee labelled in a way we do not recognise, we review it with you by hand. If the split overcharged you, we give it back."
       ],
       "rows": [
         {
           "name": "In the base",
-          "detail": "What Airbnb pays you for the reservation."
+          "detail": "What Airbnb pays for the reservation, before it is split."
         },
         {
           "name": "Not in the base",
@@ -143,10 +143,10 @@
         },
         {
           "name": "When it counts",
-          "detail": "In the month the guest leaves, not the month they booked or the month they arrived."
+          "detail": "It is charged when Airbnb pays the reservation. In your report it appears in the month the guest leaves."
         },
         {
-          "name": "A month with no departures",
+          "name": "A month with no reservations",
           "detail": "Zero. There is no monthly minimum and no charge for keeping the plan open."
         }
       ]
@@ -154,11 +154,11 @@
     {
       "id": "cobro",
       "title": "How we charge you",
-      "plain": "Airbnb pays you. We invoice you at the end of the month, outside the app.",
+      "plain": "Airbnb pays you your share and pays us ours, with each reservation.",
       "body": [
-        "Airbnb pays you, straight into your account. We never touch that payment: it is not paid to us, it is not split, and nothing comes out of it for us.",
-        "At the end of the month we charge 12% of the base described above and you get the tax document that corresponds. The charge is paid outside the app: no card on file, no checkout and no automatic debit.",
-        "The bill comes with the reservations that make it up, so you can reconcile it yourself. If a number does not add up for you, tell us and we go through it with whatever each of us has: the bill gets corrected, not defended.",
+        "The split is set up in Airbnb. With each reservation, Airbnb pays your share straight into your account and pays us ours. Your share never passes through our hands.",
+        "Our share is 12% of the base described above, and you get the tax document that corresponds. It is all automated: we keep no card on file and there is no separate payment to make.",
+        "Every month we send you the bill with the reservations that make it up, so you can reconcile it yourself. If a number does not add up for you, tell us and we go through it with whatever each of us has: the bill gets corrected, not defended.",
         "The taxes on your own rental are yours and we do not opine on them. What we do say is that the 12% we charge you already has its tax inside."
       ],
       "rows": []
@@ -170,9 +170,9 @@
       "body": [
         "You join like this: you create your account, connect your listing and request the plan from your account. A person at Luxel activates it by hand, never a system on its own, and we talk to you first. Nobody ends up hired by a single click.",
         "You leave whenever you want. You can cancel from your account with one click or by writing to info@serviciosluxel.cl. Leaving will never take more steps than joining, and we will not ask you to settle a bill before we let you go.",
-        "There is no lock-in period and no penalty for leaving. So that no stay is left hanging, we coordinate the exit with 30 days of notice: in those days we keep serving what is already booked and hand the operation back in order, with what you need to carry on. If you would rather cut it short, we talk about it; we are not going to hold on to you.",
+        "There is no lock-in period and no penalty for leaving. So that no stay is left hanging, we agree a sensible handover period with you, based on the reservations already taken: during that period we keep serving what is already booked and hand the operation back in order, with what you need to carry on. If you would rather cut it short, we talk about it; we are not going to hold on to you.",
         "Reservations a guest already has accepted are honoured. We serve them until they end or until you take the operation over, whichever comes first, and the 12% applies to them as always.",
-        "We can end it too, if the unit is not in a condition to receive guests or if we cannot get access to the listing. If that happens we give you the same notice and we do not leave you with stays in progress uncovered."
+        "We can end it too, if the unit is not in a condition to receive guests or if we cannot get access to the listing. If that happens we agree an equally sensible period with you and we do not leave you with stays in progress uncovered."
       ],
       "rows": []
     },

@@ -48,7 +48,7 @@ people. Luxel does the work:
   conserje receives the guest list by WhatsApp.
 
 The host keeps the calendar (blocked dates) and the income. Airbnb pays the host
-directly. Luxel invoices the plan at the end of the month.
+their share and pays Luxel its share, with each booking.
 
 ### Target hosts
 
@@ -72,7 +72,7 @@ Each stage lists the surface in `apps/web`, the job-to-be-done and the metric.
 | **4. Plan request**       | `/properties` plan bar → `requestMyPlan` (status `requested`)                                                     | "Ask for the plan."                          | `plan_subscriptions` in `requested`            |
 | **5. Hospitable connect** | The host grants Luxel access in Hospitable. An operator assigns the listing at `/listings` in the operator panel. | "Connect my listing."                        | listings with an owner                         |
 | **6. Luxel operates**     | Sync, check-in links, AI replies, cleanings, crew and conserje WhatsApp                                           | "Nothing to do."                             | occupancy, AI answer rate, cleanings confirmed |
-| **7. Monthly report**     | Luxel invoices the plan and sends the report. Both are manual today.                                              | "See what I earned and what I paid."         | active plans, churn                            |
+| **7. Monthly report**     | Airbnb pays each side its share. Luxel sends the report by hand today.                                            | "See what I earned and what I paid."         | active plans, churn                            |
 
 A Luxel operator sets the plan to `active` after the first conversation. There
 is no self-serve activation and no trial.
@@ -104,9 +104,9 @@ because there is nothing to compare.
 
 The guest pays the cleaning through the listing's cleaning fee. That fee is
 100% for the cleaning crew, and Luxel charges no commission on it. The
-commission base is the booking only. Billing is off-platform today: Airbnb pays
-the host, and Luxel invoices at the end of the month. Airbnb co-host payout
-splitting is not configured, so no copy may say that Airbnb pays Luxel. The
+commission base is the booking only. An operator sets the payout split
+up in Airbnb. With each booking, Airbnb pays the host their share and pays Luxel
+its share. Luxel sends a monthly report. The
 revenue figure comes from the Hospitable calendar.
 
 ---
@@ -141,9 +141,7 @@ Hospitable, PriceLabs, the WhatsApp worker and `apps/admin`.
   cleaning).
 - Plan activation from `apps/admin` instead of SQL.
 - A monthly report generated from the calendar data.
-- A revenue mirror, so the 12% invoice comes from data.
-- Airbnb co-host payout splitting, if an operator sets it up. Until then Luxel
-  invoices off-platform.
+- A revenue mirror, so the 12% in the report comes from data.
 
 ### Later — growth
 

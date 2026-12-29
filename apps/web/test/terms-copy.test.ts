@@ -96,17 +96,11 @@ describe('terms catalogs', () => {
     expect(prose(es)).toContain('IVA incluido');
   });
 
-  it('never says Airbnb pays Luxel, deducts the fee or splits the payout', () => {
+  it('says Airbnb splits each payout and never that Luxel invoices at the end of the month', () => {
     const banned: Record<GuestLocale, string[]> = {
-      es: ['Airbnb nos paga', 'co-anfitrión', 'copanfitrión', 'reparte el pago', 'divide el pago'],
-      en: [
-        'Airbnb pays Luxel',
-        'Airbnb pays us',
-        'co-host',
-        'splits the payout',
-        'deducts our fee',
-      ],
-      pt: ['Airbnb nos paga', 'Airbnb paga a Luxel', 'coanfitrião', 'divide o pagamento'],
+      es: ['fin de mes', 'Airbnb te paga a ti', 'no lo dividimos'],
+      en: ['end of the month', 'it is not split', 'outside the app'],
+      pt: ['fim do mês', 'não é dividido', 'fora do aplicativo'],
     };
     for (const [locale, doc] of DOCS) {
       const text = prose(doc).toLowerCase();
@@ -114,8 +108,9 @@ describe('terms catalogs', () => {
         expect(text, `${locale} / ${phrase}`).not.toContain(phrase.toLowerCase());
       }
     }
-    expect(prose(es)).toContain('Airbnb te paga a ti');
-    expect(prose(termsDoc('en'))).toContain('Airbnb pays you');
+    expect(prose(es)).toContain('Airbnb te deposita tu parte a ti');
+    expect(prose(termsDoc('en'))).toContain('Airbnb pays your share');
+    expect(prose(termsDoc('pt'))).toContain('o Airbnb deposita a sua parte');
   });
 
   it('keeps the banned marketing phrases out of every language', () => {
@@ -155,11 +150,13 @@ describe('terms catalogs', () => {
     }
   });
 
-  it('states the exit notice the account copy already promises', () => {
+  it('agrees a sensible handover period on exit and fixes no number of days', () => {
     const exit = (doc: TermsDoc) => doc.sections.find((s) => s.id === 'alta-y-baja')!;
-    expect(exit(es).body.join('\n')).toContain('30 días');
-    expect(exit(termsDoc('en')).body.join('\n')).toContain('30 days');
-    expect(exit(termsDoc('pt')).body.join('\n')).toContain('30 dias');
+    expect(exit(es).body.join('\n')).toContain('plazo prudente');
+    expect(exit(termsDoc('en')).body.join('\n')).toContain('sensible handover period');
+    expect(exit(termsDoc('pt')).body.join('\n')).toContain('prazo prudente');
+    for (const [locale, doc] of DOCS)
+      expect(exit(doc).body.join('\n'), locale).not.toMatch(/30 (días|days|dias)/);
   });
 
   it('points every reader at the privacy policy', () => {

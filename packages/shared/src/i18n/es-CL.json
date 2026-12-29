@@ -91,8 +91,8 @@
           "body": "Precios, huéspedes, aseo entre estadías, inventario y reparaciones menores."
         },
         "earn": {
-          "title": "Airbnb te paga a ti",
-          "body": "A fin de mes te cobramos el {pct}% de tus reservas y te mandamos el reporte."
+          "title": "Airbnb te deposita tu parte",
+          "body": "Con cada reserva, Airbnb te deposita tu parte a ti y la nuestra, el {pct}%, a nosotros. Todo automatizado. Cada mes te mandamos el reporte."
         }
       }
     },
@@ -123,7 +123,7 @@
     "listings_hint": "El monto de arriba es por cada una.",
     "total_listings": "total por {n} propiedades",
     "per_month": "al mes",
-    "note": "Es una estimación: cobramos sobre las reservas reales del mes, sin la tarifa de limpieza. Airbnb te paga a ti y nosotros te cobramos a fin de mes.",
+    "note": "Es una estimación: cobramos sobre las reservas reales del mes, sin la tarifa de limpieza. Airbnb deposita a cada uno su parte.",
     "cta": "Crear mi cuenta",
     "cta_hint": "Después te contactamos para activar tu plan.",
     "net_label": "Lo que te queda cada mes",
@@ -151,13 +151,13 @@
       "state_cancelled": "Cancelado",
       "body_none": "Solicítalo y te contactamos para activarlo. Sin contrato de permanencia.",
       "body_requested": "Recibimos tu solicitud. Te contactamos para activarlo.",
-      "body_active": "Administramos tu Airbnb completo. Airbnb te paga a ti y nosotros te cobramos a fin de mes.",
+      "body_active": "Administramos tu Airbnb completo. Airbnb deposita a cada uno su parte con cada reserva.",
       "body_cancelled": "Plan cancelado. Puedes volver cuando quieras.",
       "request": "Solicitar el plan",
       "rerequest": "Solicitar de nuevo",
       "cancel": "Cancelar el plan",
       "cancel_title": "¿Cancelar el plan?",
-      "cancel_body": "Te contactamos para coordinar la salida con 30 días de aviso. Puedes volver cuando quieras.",
+      "cancel_body": "Te contactamos para acordar un plazo prudente de entrega, según las reservas ya tomadas. Puedes volver cuando quieras.",
       "cancel_body_requested": "Cancelamos tu solicitud. Puedes pedirla de nuevo cuando quieras.",
       "cancel_confirm": "Sí, cancelar",
       "cancel_keep": "Mantener el plan",
@@ -240,7 +240,7 @@
     "quote_revenue": "Sobre {revenue} de ingresos por reservas al mes.",
     "quote_revenue_each": "Sobre {revenue} de ingresos por reservas al mes, por cada propiedad.",
     "quote_cleaning": "La tarifa de limpieza que paga el huésped no entra: va completa al equipo de aseo.",
-    "quote_billing": "Airbnb te paga a ti. Nosotros te cobramos a fin de mes.",
+    "quote_billing": "Airbnb deposita a cada uno su parte con cada reserva.",
     "quote_no_revenue": "Dime cuánto generan tus reservas en un mes y te muestro el número exacto."
   },
   "errors": {
@@ -262,8 +262,8 @@
       "furnished": "No. Si hace falta, la amoblamos y preparamos nosotros. Lo vemos en el video que nos mandas.",
       "cleaning": "El huésped, con la tarifa de limpieza del anuncio. Esa tarifa va completa al equipo de aseo: no te cobramos nada sobre ella.",
       "own_use": "Sí. Bloqueas las fechas que quieras y nosotros ajustamos el calendario.",
-      "income": "Airbnb te paga directo a ti. A fin de mes te cobramos sobre lo que generaron tus reservas, con el detalle de cada una.",
-      "contract": "No. Puedes salir con 30 días de aviso.",
+      "income": "El reparto queda configurado en Airbnb. Con cada reserva, Airbnb te deposita tu parte a ti y la nuestra a nosotros. Todo automatizado. Cada mes te mandamos el detalle.",
+      "contract": "No hay permanencia mínima ni multa. Si quieres terminar, acordamos contigo un plazo prudente para entregarte todo en orden, según las reservas que ya estén tomadas.",
       "damage": "Lo documentamos, gestionamos el reclamo con Airbnb y coordinamos la reparación."
     }
   },
@@ -346,7 +346,7 @@
   "connect": {
     "title": "Conecta tu Airbnb",
     "intro_1": "Nos das acceso a tu cuenta de Airbnb y desde ahí nos hacemos cargo: precios, huéspedes, aseo entre estadías y el reporte de cada mes.",
-    "intro_2": "No instalas nada y tu propiedad sigue siendo tuya. Airbnb te paga a ti, directo, como siempre.",
+    "intro_2": "No instalas nada y tu propiedad sigue siendo tuya. Airbnb te deposita tu parte con cada reserva.",
     "start_cta": "Conectar mi Airbnb",
     "pending_title": "Te contactamos",
     "pending_body": "Una persona de Luxel te escribe. Lo conectamos en una llamada o te mandamos la guía.",
@@ -560,11 +560,11 @@
     "inc_inventory": "Inventario y reposición",
     "inc_repairs": "Reparaciones menores",
     "inc_report": "Reporte mensual de tus ingresos",
-    "billing": "Airbnb te paga a ti como siempre. A fin de mes te cobramos el {pct}% de lo que generaron tus reservas. La tarifa de limpieza no entra: va completa al equipo de aseo.",
+    "billing": "Con cada reserva, Airbnb te deposita tu parte a ti y la nuestra a nosotros. La nuestra es el {pct}% de lo que generan tus reservas. La tarifa de limpieza no entra: va completa al equipo de aseo.",
     "flow_title": "Cómo se reparte la plata",
     "flow_guest": "El huésped le paga a Airbnb.",
-    "flow_host": "Airbnb te paga a ti, directo a tu cuenta.",
-    "flow_fee": "A fin de mes te cobramos el {pct}% de lo que generaron tus reservas, IVA incluido.",
+    "flow_host": "Airbnb te deposita tu parte a ti, directo a tu cuenta.",
+    "flow_fee": "Airbnb nos deposita la nuestra: el {pct}% de lo que generan tus reservas, IVA incluido.",
     "flow_cleaning": "La tarifa de limpieza va completa al equipo de aseo. No cobramos nada sobre ella."
   },
   "ui": {

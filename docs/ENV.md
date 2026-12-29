@@ -55,8 +55,8 @@ effect and fails silently:
 
 ### Billing
 
-Plan billing is not in code. Luxel invoices the plans off-platform at the end
-of the month. There is no payment variable to set.
+Plan billing is not in code. Airbnb pays Luxel its share of each payout.
+There is no payment variable to set.
 
 `NEXT_PUBLIC_POSTHOG_KEY` and `NEXT_PUBLIC_POSTHOG_HOST` are not operator steps
 on Vercel. `infra/vercel` sets both on the web project, because a PostHog

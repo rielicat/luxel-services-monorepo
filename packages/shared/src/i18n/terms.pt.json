@@ -4,9 +4,9 @@
   "title": "Termos do serviço",
   "lead": "Aqui está, sem letras miúdas, como funciona administrar o seu Airbnb conosco: o que fazemos, o que não fazemos, quanto cobramos, sobre o que esse valor é calculado e como você sai no dia em que quiser sair.",
   "updated_label": "Atualizados em",
-  "updated_value": "4 de setembro de 2026",
+  "updated_value": "29 de dezembro de 2026",
   "version_label": "Versão",
-  "version_value": "1.0",
+  "version_value": "1.1",
   "lang_label": "Ler em",
   "lang_es": "Español",
   "lang_en": "English",
@@ -127,15 +127,15 @@
       "title": "Sobre o que os 12% são calculados",
       "plain": "Sobre a reserva, e nunca sobre a taxa de limpeza que o hóspede paga.",
       "body": [
-        "A base é o que o Airbnb paga a você pela reserva, menos a taxa de limpeza que o hóspede pagou nessa mesma reserva.",
+        "A base é o que o Airbnb paga pela reserva, antes da divisão, menos a taxa de limpeza que o hóspede pagou nessa mesma reserva.",
         "Essa taxa de limpeza vai inteira para a equipe de limpeza. Não ficamos com nada dela e não cobramos comissão sobre ela. Pagamos a equipe contra um documento — um contrato ou um recibo de honorários — para que se veja onde esse dinheiro termina.",
-        "Uma reserva conta no mês em que o hóspede vai embora. Uma estadia em curso ainda não entra: entra no mês em que termina. Um mês sem saídas não tem cobrança, e não há mínimo por baixo.",
-        "Reconhecemos essa taxa pela forma como o Airbnb a etiqueta. Se uma reserva chegar em outra moeda, ou com a taxa de limpeza etiquetada de um jeito que não reconhecemos, revisamos com você à mão antes de cobrar. Se ainda assim cobrarmos a mais, devolvemos."
+        "A cobrança acontece quando o Airbnb paga a reserva. No seu relatório, a reserva aparece no mês em que o hóspede vai embora. Sem reservas não há cobrança, e não há mínimo por baixo.",
+        "Reconhecemos essa taxa pela forma como o Airbnb a etiqueta. Se uma reserva chegar em outra moeda, ou com a taxa de limpeza etiquetada de um jeito que não reconhecemos, revisamos com você à mão. Se a divisão cobrou a mais, devolvemos."
       ],
       "rows": [
         {
           "name": "Entra na base",
-          "detail": "O que o Airbnb paga a você pela reserva."
+          "detail": "O que o Airbnb paga pela reserva, antes da divisão."
         },
         {
           "name": "Não entra na base",
@@ -143,10 +143,10 @@
         },
         {
           "name": "Quando conta",
-          "detail": "No mês em que o hóspede vai embora, não no mês em que reservou nem no mês em que chegou."
+          "detail": "É cobrada quando o Airbnb paga a reserva. No seu relatório aparece no mês em que o hóspede vai embora."
         },
         {
-          "name": "Mês sem saídas",
+          "name": "Mês sem reservas",
           "detail": "Cobrança zero. Não há mínimo mensal nem cobrança por manter o plano aberto."
         }
       ]
@@ -154,11 +154,11 @@
     {
       "id": "cobro",
       "title": "Como cobramos de você",
-      "plain": "O Airbnb paga a você. Nós cobramos no fim do mês, fora do aplicativo.",
+      "plain": "O Airbnb deposita a sua parte para você e a nossa para nós, a cada reserva.",
       "body": [
-        "O Airbnb paga a você, direto na sua conta. Nós não tocamos nesse pagamento: ele não é depositado para nós, não é dividido e nada sai dele para o nosso lado.",
-        "No fim do mês cobramos os 12% da base descrita acima e você recebe o documento fiscal correspondente. A cobrança é paga fora do aplicativo: não há cartão salvo, não há carrinho e não há débito automático.",
-        "A conta vem com o detalhe das reservas que a compõem, para que você mesmo possa conferir. Se um número não fechar, diga: revisamos com o que cada um tiver. A conta se corrige, não se defende.",
+        "A divisão fica configurada no Airbnb. A cada reserva, o Airbnb deposita a sua parte direto na sua conta e a nossa para nós. A sua parte nunca passa pelas nossas mãos.",
+        "A nossa parte são os 12% da base descrita acima, e você recebe o documento fiscal correspondente. Tudo automatizado: não guardamos o seu cartão e não há um pagamento à parte para fazer.",
+        "Todo mês enviamos a conta com o detalhe das reservas que a compõem, para que você mesmo possa conferir. Se um número não fechar, diga: revisamos com o que cada um tiver. A conta se corrige, não se defende.",
         "Os impostos do seu próprio aluguel são seus e não opinamos sobre eles. O que dizemos é que os 12% que cobramos já trazem o imposto dentro."
       ],
       "rows": []
@@ -170,9 +170,9 @@
       "body": [
         "Você entra assim: cria a sua conta, conecta o seu anúncio e pede o plano pela sua conta. Uma pessoa da Luxel ativa à mão, nunca um sistema sozinho, e antes disso conversamos com você. Ninguém fica contratado por um clique.",
         "Você sai quando quiser. Pode cancelar pela sua conta com um clique ou escrevendo para info@serviciosluxel.cl. Sair nunca vai custar mais passos do que entrar, e não vamos pedir que você esteja em dia com uma cobrança para deixá-lo sair.",
-        "Não há fidelidade nem multa por sair. Para que nenhuma estadia fique no ar, combinamos a saída com 30 dias de aviso: nesses dias seguimos atendendo o que já está reservado e devolvemos a operação organizada, com o que você precisa para seguir. Se preferir cortar antes, conversamos; não vamos segurar você.",
+        "Não há fidelidade nem multa por sair. Para que nenhuma estadia fique no ar, combinamos com você um prazo prudente de entrega, conforme as reservas já feitas: nesse prazo seguimos atendendo o que já está reservado e devolvemos a operação organizada, com o que você precisa para seguir. Se preferir cortar antes, conversamos; não vamos segurar você.",
         "As reservas que um hóspede já tem aceitas são respeitadas. Atendemos até que terminem ou até que você assuma a operação, o que vier primeiro, e sobre elas os 12% se aplicam como sempre.",
-        "Nós também podemos encerrar, se a unidade não estiver em condições de receber hóspedes ou se não conseguirmos acesso ao anúncio. Se isso acontecer avisamos com a mesma antecedência e não deixamos você com estadias em curso sem cobertura."
+        "Nós também podemos encerrar, se a unidade não estiver em condições de receber hóspedes ou se não conseguirmos acesso ao anúncio. Se isso acontecer combinamos com você um prazo igualmente prudente e não deixamos você com estadias em curso sem cobertura."
       ],
       "rows": []
     },

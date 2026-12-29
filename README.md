@@ -9,8 +9,8 @@ The app mirrors the listings and reservations. A Hospitable message rule sends
 the guest the check-in link. The check-in page renders in `es`, `en`, or `pt`.
 **Lux**, the AI concierge, answers guest messages from the property's own data.
 A Luxel operator reviews each reply before it reaches the guest. Conserjes and the cleaning crew get
-WhatsApp templates from Luxel. Airbnb pays the host, and Luxel invoices the fee
-at the end of the month with a report.
+WhatsApp templates from Luxel. With each booking, Airbnb pays the host their
+share and pays Luxel its share. Luxel sends a monthly report.
 
 ## Strategy & design docs
 

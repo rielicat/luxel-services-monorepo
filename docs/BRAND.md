@@ -76,24 +76,23 @@ who files a ticket and waits.
 
 ### Do / Don't (es-CL example copy)
 
-| Context       | ✅ Do                                                      | ❌ Don't                                         |
-| ------------- | ---------------------------------------------------------- | ------------------------------------------------ |
-| Hero CTA      | "Ver el precio"                                            | "SOLICITE UNA COTIZACIÓN AHORA"                  |
-| Price shown   | "12% de lo que genera tu propiedad cada mes."              | "Precios sujetos a evaluación posterior."        |
-| Billing       | "Airbnb te paga a ti. Te cobramos a fin de mes."           | "Airbnb nos paga y te descuenta la comisión."    |
-| Plan status   | "Plan solicitado — te contactamos para activarlo."         | "Su solicitud está en proceso."                  |
-| Chat greeting | "¡Hola! Soy Lux. ¿Te cuento cómo administramos tu Airbnb?" | "Bienvenido al chatbot. Seleccione una opción."  |
-| Confirmation  | "Listo, tu Airbnb ya está conectado."                      | "Su transacción ha sido procesada exitosamente." |
-| Human handoff | "Te paso con una persona por WhatsApp al toque."           | "Su solicitud será derivada a un ejecutivo."     |
-| Empty state   | "Aún no tienes propiedades conectadas."                    | "No hay datos disponibles."                      |
+| Context       | ✅ Do                                                       | ❌ Don't                                         |
+| ------------- | ----------------------------------------------------------- | ------------------------------------------------ |
+| Hero CTA      | "Ver el precio"                                             | "SOLICITE UNA COTIZACIÓN AHORA"                  |
+| Price shown   | "12% de lo que genera tu propiedad cada mes."               | "Precios sujetos a evaluación posterior."        |
+| Billing       | "Airbnb te deposita tu parte a ti y la nuestra a nosotros." | "Te facturamos a fin de mes."                    |
+| Plan status   | "Plan solicitado — te contactamos para activarlo."          | "Su solicitud está en proceso."                  |
+| Chat greeting | "¡Hola! Soy Lux. ¿Te cuento cómo administramos tu Airbnb?"  | "Bienvenido al chatbot. Seleccione una opción."  |
+| Confirmation  | "Listo, tu Airbnb ya está conectado."                       | "Su transacción ha sido procesada exitosamente." |
+| Human handoff | "Te paso con una persona por WhatsApp al toque."            | "Su solicitud será derivada a un ejecutivo."     |
+| Empty state   | "Aún no tienes propiedades conectadas."                     | "No hay datos disponibles."                      |
 
 **Style rules:** Amounts with the Chilean thousands separator (`$210.000`, never
 `$210,000`), IVA included. The fee is one number: `12%` of "tus ingresos". The
 guest cleaning fee is 100% for the crew and carries no commission. Never
 say "0% comisión", "tarifa plana", "14 días gratis", "prueba gratis" or "m²".
-Never say that Airbnb pays Luxel or deducts the fee: Airbnb pays the host, and
-Luxel charges at the end of the month. The host never "answers guests" or
-"manages the crew": Luxel does. Never hardcode strings in components — all copy
+Airbnb splits each payout: never say that Luxel invoices at the end of the
+month. The host never "answers guests" or "manages the crew": Luxel does. Never hardcode strings in components — all copy
 lives in `packages/shared/src/i18n/es-CL.json`.
 
 **Never name a city.** No city appears in any copy a person reads: no hero, no

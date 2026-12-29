@@ -141,7 +141,8 @@ Workers R2 Storage: Edit`. Apply that stack before any `wrangler deploy`:
     the Workflow the reviews still run, one attempt per night, from the cron
     sweep.
 
-Plan billing has no external account. Luxel invoices the plans off-platform.
+Plan billing has no external account. Airbnb pays Luxel its share of
+each payout.
 
 ## Vercel setup (per project)
 

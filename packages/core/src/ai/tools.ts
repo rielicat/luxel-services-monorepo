@@ -125,7 +125,7 @@ function getAirbnbQuote(input: Record<string, unknown>): ToolResult {
     `Nuestro cobro es ${feeText} al mes${forAll}. ${priceLine}`,
     'Parte SIEMPRE por lo que le queda al anfitrión; nuestro cobro va después y en segundo plano.',
     'La tarifa de limpieza que paga el huésped no entra en esta base: va completa al equipo de aseo y no le cobramos nada sobre ella.',
-    'Airbnb le paga los ingresos directo al anfitrión y Luxel factura a fin de mes con el detalle.',
+    'Con cada reserva, Airbnb le deposita su parte al anfitrión y la nuestra a Luxel. Cada mes Luxel manda el reporte con el detalle.',
     'Ya se muestra UNA tarjeta con el resultado: no vuelvas a llamar esta herramienta en la misma respuesta para un segundo escenario.',
   ].join(' ');
 

@@ -52,7 +52,7 @@ test('the terms of service state the one plan and how the host leaves', async ({
   await expect(page.getByRole('heading', { name: 'Términos del servicio' })).toBeVisible();
   await expect(page.getByText('todavía no lo revisa un abogado')).toBeVisible();
   await expect(page.getByRole('heading', { name: 'El plan: uno solo' })).toBeVisible();
-  await expect(page.getByText('Airbnb te paga a ti').first()).toBeVisible();
+  await expect(page.getByText('Airbnb te deposita tu parte a ti').first()).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Cómo entras y cómo sales' })).toBeVisible();
 });
 
